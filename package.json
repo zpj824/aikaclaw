@@ -1,17 +1,17 @@
 {
   "name": "aikaclaw",
-  "version": "2026.3.27",
+  "version": "2026.3.30",
   "description": "Multi-channel AI gateway with extensible messaging integrations",
   "keywords": [],
-  "homepage": "https://github.com/AIKA747/aikaclaw#readme",
+  "homepage": "https://github.com/aikaclaw/aikaclaw#readme",
   "bugs": {
-    "url": "https://github.com/AIKA747/aikaclaw/issues"
+    "url": "https://github.com/aikaclaw/aikaclaw/issues"
   },
   "license": "MIT",
   "author": "",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AIKA747/aikaclaw.git"
+    "url": "git+https://github.com/aikaclaw/aikaclaw.git"
   },
   "bin": {
     "aikaclaw": "aikaclaw.mjs"
@@ -827,7 +827,7 @@
   },
   "peerDependencies": {
     "@napi-rs/canvas": "^0.1.89",
-    "node-llama-cpp": "3.18.1"
+    "node-llama-cpp": "3.16.2"
   },
   "peerDependenciesMeta": {
     "node-llama-cpp": {
